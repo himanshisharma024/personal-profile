@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Himanshi Sharma  · Profile</title>
+  <style>
+    :root{color-scheme:light;--bg:#eef1f7;--card:#fff;--ink:#19243a;--muted:#526078;--line:#dce2ec;--chip:#edf1ff;--accent:#3949bc;--shadow:0 24px 65px #23365a20;--glow:#d5defa}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#101624;--card:#1b2435;--ink:#f0f3ff;--muted:#aab8d0;--line:#344157;--chip:#293757;--accent:#b3c0ff;--shadow:0 24px 65px #0005;--glow:#253353}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 12%,var(--glow),transparent 50%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background-color .2s,color .2s}
+    .shell{width:min(100% - 40px,880px);margin:auto;padding:28px 0 48px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:clamp(32px,8vh,90px)}
+    .brand{display:flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.17em;font-weight:750;color:var(--muted)}
+    .mark{width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#4859ca;color:white;letter-spacing:0}
+    button{font:inherit;cursor:pointer}
+    button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .theme,.copy{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-weight:650}
+    .theme{padding:10px 14px;font-size:.88rem}
+    svg{display:block;flex-shrink:0}
+    main{display:grid;place-items:center}
+    .card{width:min(100%,580px);background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+    .cover{height:150px;position:relative;overflow:hidden;background:linear-gradient(115deg,#283a96,#5366d4 58%,#8766c7)}
+    .cover svg{width:100%;height:100%;position:absolute;inset:0;opacity:.42}
+    .content{padding:0 clamp(22px,5vw,38px) 32px;position:relative}
+    .avatar{width:90px;height:90px;display:grid;place-items:center;border:5px solid var(--card);border-radius:26px;background:linear-gradient(145deg,#cbd5ff,#a999ef);color:#253470;font-size:1.85rem;font-weight:760;letter-spacing:-.06em;margin-top:-45px;position:relative;box-shadow:0 5px 16px #1d29752b}
+    .availability{display:inline-flex;align-items:center;gap:7px;margin-top:18px;color:var(--muted);font-size:.8rem;font-weight:650}
+    .dot{width:9px;height:9px;border-radius:50%;background:#24a36a;box-shadow:0 0 0 3px #24a36a25}
+    h1{font-size:clamp(2rem,7vw,3rem);line-height:1.08;letter-spacing:-.055em;margin:9px 0 5px}
+    .role{margin:0;color:var(--accent);font-weight:700;font-size:1.13rem}
+    .bio{color:var(--muted);line-height:1.65;margin:17px 0 22px}
+    .skills{border-top:1px solid var(--line);padding-top:20px}
+    h2{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+    ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+    li{background:var(--chip);color:var(--accent);border-radius:999px;padding:8px 13px;font-size:.9rem;font-weight:650}
+    .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .copy{padding:12px 17px;background:#4052bd;color:white;border-color:#4052bd}
+    .copy:hover{background:#33439e}
+    .theme:hover{border-color:var(--accent)}
+    #status{font-size:.85rem;color:var(--muted);min-height:1em}
+    footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:25px}
+    @media(max-width:480px){.shell{width:calc(100% - 24px);padding-top:16px}header{margin-bottom:28px}.cover{height:120px}.card{border-radius:20px}.content{padding-bottom:24px}.brand{letter-spacing:.1em}.theme{padding:9px 10px}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">H</span> PROFILE</div>
+      <button class="theme" id="theme" type="button" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"/></svg>
+        <span id="theme-label">Dark mode</span>
+      </button>
+    </header>
+    <main>
+      <article class="card" aria-labelledby="name">
+        <div class="cover" aria-hidden="true">
+          <svg viewBox="0 0 580 150" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#dce5ff" stroke-width="1.3">
+            <g transform="translate(455 74) rotate(-24)"><ellipse rx="125" ry="34"/><ellipse rx="125" ry="48"/><ellipse rx="125" ry="62"/><ellipse rx="125" ry="76"/><ellipse rx="125" ry="90"/></g>
+            <path d="M0 105 Q100 25 205 92 T390 75 M0 116 Q100 36 205 103 T390 86 M0 127 Q100 47 205 114 T390 97"/>
+            <circle cx="350" cy="35" r="3" fill="#fff"/><circle cx="518" cy="110" r="3" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="content">
+          <div class="avatar" aria-hidden="true">HS</div>
+          <div class="availability"><span class="dot"></span> Open to opportunities</div>
+          <h1 id="name">Himanshi Sharma</h1>
+          <p class="role">Frontend Developer</p>
+          <p class="bio">I build thoughtful, accessible web experiences with a focus on clean interfaces and responsive design.</p>
+          <section class="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">Technical skills</h2>
+            <ul><li>JavaScript</li><li>React</li><li>CSS</li></ul>
+          </section>
+          <div class="actions">
+            <button class="copy" id="copy" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              Copy email
+            </button>
+            <span id="status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer>Personal portfolio · Profile</footer>
+  </div>
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById('theme');
+    const themeLabel = document.getElementById('theme-label');
+    const preference = window.matchMedia('(prefers-color-scheme: dark)');
+    let savedTheme;
+    try { savedTheme = localStorage.getItem('profile-theme'); } catch (_) {}
+    function applyTheme(theme) {
+      const dark = theme === 'dark';
+      root.dataset.theme = dark ? 'dark' : 'light';
+      themeButton.setAttribute('aria-pressed', String(dark));
+      themeLabel.textContent = dark ? 'Light mode' : 'Dark mode';
+    }
+    applyTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : preference.matches ? 'dark' : 'light');
+    themeButton.addEventListener('click', () => {
+      savedTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      applyTheme(savedTheme);
+      try { localStorage.setItem('profile-theme', savedTheme); } catch (_) {}
+    });
+    preference.addEventListener('change', event => {
+      if (savedTheme !== 'dark' && savedTheme !== 'light') applyTheme(event.matches ? 'dark' : 'light');
+    });
+    const email = 'alex@example.com';
+    const status = document.getElementById('status');
+    document.getElementById('copy').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        status.textContent = 'Email copied!';
+      } catch (_) {
+        const field = document.createElement('textarea');
+        field.value = email;
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch (_) {}
+        field.remove();
+        status.textContent = copied ? 'Email copied!' : 'Email: ' + email;
+      }
+    });
+  </script>
+</body>
+</html>
